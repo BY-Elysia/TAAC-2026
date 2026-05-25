@@ -1,0 +1,24 @@
+# Local assistant settings
+.claude/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Data and training artifacts
+*.parquet
+_taac2026_*_pdf.txt
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.log
+events.out.tfevents*
+ckpt/
+checkpoints/
+logs/
+runs/
+
+# Archives and temporary files
+*.zip
+*.tmp
